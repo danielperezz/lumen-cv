@@ -15,6 +15,7 @@ from server.models.core import (
     SavedJob,
     User,
 )
+from server.models.profile_document import ProfileDocument
 
 __all__ = [
     "GeneratedCV",
@@ -25,6 +26,7 @@ __all__ = [
     "JobDescriptionDraft",
     "MatchScore",
     "Profile",
+    "ProfileDocument",
     "ProfileEducation",
     "ProfileExperience",
     "ProfileProject",
